@@ -1,0 +1,16 @@
+# .gitignore
+
+# Python compilation
+__pycache__/
+*.py[cod]
+
+# Environment variables (CRITICAL)
+.env
+
+# Poetry / Virtual Envs
+.venv/
+dist/
+
+# IDE settings (Optional but recommended)
+.vscode/
+.idea/
